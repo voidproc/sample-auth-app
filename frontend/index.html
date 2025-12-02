@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>sample-auth-app</title>
+</head>
+<body>
+  <h1>sample-auth-app</h1>
+
+  <div id="auth-area">
+    <p id="user-info">ログインしていません</p>
+    <button id="login">Googleでログイン</button>
+    <button id="logout" style="display:none;">ログアウト</button>
+  </div>
+
+  <hr />
+
+  <div id="app-area" style="display:none;">
+    <h2>アプリ本体</h2>
+    <button id="check-api">ログイン状態の検証（→Functions）</button>
+    <pre id="api-result"></pre>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
